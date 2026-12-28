@@ -1,0 +1,9 @@
+{
+  "name": "andhra-pickles-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Andhra homemade pickles and spice powders ordering application",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "express": "^4.21.2", "pg": "^8.13.1", "helmet": "^8.0.0" }
+}

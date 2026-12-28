@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Homemade Andhra pickles, karam podi and traditional flavours delivered to your home.">
+  <title>Vag Foods | Taste of Andhra</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">వ</span><span><b>VAG FOODS</b><small>GOOD FOOD. TRADITIONAL ROOTS.</small></span></a>
+  <nav><a href="#products">Shop</a><a href="#story">Our Story</a><button class="cart-button" id="cartToggle">Cart <span id="cartCount">0</span></button></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">HOMEMADE • TRADITIONAL • ANDHRA</p><h1>A little spice.<br><em>A lot of tradition.</em></h1>
+      <p>Bring the authentic taste of Andhra kitchens to your table with our homemade pickles and podis.</p>
+      <a class="primary" href="#products">Explore our products</a><div class="hero-note">Made with care · Packed fresh · Delivered to your door</div>
+    </div>
+    <div class="hero-art"><div class="sun"></div><div class="jar jar-one"><span>మామిడి</span><b>AVAKAYA</b></div><div class="jar jar-two"><span>గోంగూర</span><b>GONGURA</b></div><div class="chilli">🌶️</div></div>
+  </section>
+  <section class="trust"><div>🌿 <b>Traditional recipes</b><small>Andhra-style flavours</small></div><div>🥣 <b>Small-batch care</b><small>Made with attention</small></div><div>📦 <b>Doorstep delivery</b><small>Order from home</small></div></section>
+  <section class="products-section" id="products">
+    <div class="section-heading"><div><p class="eyebrow">FROM OUR KITCHEN</p><h2>Shop our favourites</h2></div><p>Choose your favourite flavour and pack size.</p></div>
+    <div class="filters" id="filters"></div><div class="product-grid" id="productGrid"><p>Loading products…</p></div>
+  </section>
+  <section class="story" id="story"><p class="eyebrow">OUR PROMISE</p><h2>Made for meals that feel like home.</h2><p>From tangy pickles to aromatic karam podi, celebrate the familiar flavours of Andhra tradition.</p></section>
+</main>
+<footer><b>VAG FOODS</b><span>Traditional taste, delivered with love.</span><small>© <span id="year"></span> Vag Foods. Demo ordering website.</small></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+  <div class="panel-head"><h2>Your cart</h2><button class="icon-button" id="closeCart" aria-label="Close cart">✕</button></div>
+  <div id="cartItems" class="cart-items"><p>Your cart is empty.</p></div>
+  <div class="cart-bottom"><div class="total-line"><b>Subtotal</b><strong id="cartTotal">₹0</strong></div><small>Delivery charges, if any, will be confirmed with you.</small><button class="primary full" id="checkoutBtn">Continue to checkout</button></div>
+</aside>
+<div class="modal" id="checkoutModal">
+  <div class="modal-card"><div class="panel-head"><h2>Delivery details</h2><button class="icon-button" id="closeCheckout">✕</button></div>
+    <form id="checkoutForm"><label>Full name<input name="customerName" required maxlength="120" placeholder="Your name"></label>
+      <label>Mobile number<input name="phone" required inputmode="tel" pattern="[0-9+\\s-]{10,15}" placeholder="10-digit mobile number"></label>
+      <label>Delivery address<textarea name="address" required rows="3" placeholder="House number, street, area, city, PIN code"></textarea></label>
+      <label>Order notes (optional)<textarea name="notes" rows="2" placeholder="Any delivery instructions"></textarea></label>
+      <div class="total-line"><b>Order total</b><strong id="checkoutTotal">₹0</strong></div><button class="primary full" type="submit">Place order</button><p class="form-message" id="formMessage"></p>
+    </form>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body></html>
